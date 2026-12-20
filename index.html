@@ -67,7 +67,7 @@
 
   form{max-width:480px;margin:0 auto;display:grid;gap:18px}
   label{display:grid;gap:6px;font-weight:600;color:var(--forest)}
-  input[type=text],input[type=email]{width:100%;padding:14px 16px;border:1px solid #BFCFC6;border-radius:12px;background:#fff;font:inherit;color:var(--text)}
+  input[type=text],input[type=email],input[type=tel]{width:100%;padding:14px 16px;border:1px solid #BFCFC6;border-radius:12px;background:#fff;font:inherit;color:var(--text)}
   .agree{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.9rem;color:var(--text)}
   .agree input{margin-top:6px;accent-color:var(--forest)}
   form .btn{padding:16px;font-size:1.05rem}
@@ -220,7 +220,8 @@
       <form id="form">
         <label>이름<input type="text" name="name" autocomplete="name" required></label>
         <label>이메일<input type="email" name="email" autocomplete="email" required></label>
-        <label class="agree"><input type="checkbox" name="agree" required><span>(필수) 사전예약 안내를 위해 이름과 이메일을 수집·이용하는 데 동의해요.</span></label>
+        <label>전화번호 (선택)<input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000"></label>
+        <label class="agree"><input type="checkbox" name="agree" required><span>(필수) 사전예약 안내를 위해 이름, 이메일, 전화번호(선택)를 수집·이용하는 데 동의해요.</span></label>
         <button class="btn" type="submit">사전예약 신청하기</button>
         <p id="msg" role="status"></p>
       </form>
